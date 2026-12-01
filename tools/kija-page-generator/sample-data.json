@@ -1,0 +1,14 @@
+{
+  "restaurant": "Marisol's Kitchen",
+  "first_name": "Marisol",
+  "city": "Dallas",
+  "cuisine": "Mexican food",
+  "score": 38,
+  "lowest_category": "Ownership, 6 of 30",
+  "failed_checks": [
+    {"title": "Your menu is a PDF", "text": "Search engines cannot read a photo or PDF menu, so your dishes do not rank."},
+    {"title": "Your Google order link goes to an app", "text": "The first Order button on your Google listing sends guests to a delivery app, not to you."},
+    {"title": "Your address does not match", "text": "Google, Yelp and your site disagree on your details, so search and AI leave you out."}
+  ],
+  "token": "sample"
+}
